@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 165" width="1200" height="165" role="img" aria-label="Find_out Animated Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040814" />
+      <stop offset="50%" stop-color="#0b1329" />
+      <stop offset="100%" stop-color="#040814" />
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.28" />
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.18" />
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="165" rx="20" />
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="1200" height="165" fill="url(#footBg)" />
+
+    <path fill="url(#wave1)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="
+          M0,96 C240,62 420,128 660,94 C900,60 1050,118 1200,88 L1200,165 L0,165 Z;
+          M0,84 C240,122 440,60 680,98 C920,130 1060,68 1200,98 L1200,165 L0,165 Z;
+          M0,96 C240,62 420,128 660,94 C900,60 1050,118 1200,88 L1200,165 L0,165 Z" />
+    </path>
+    <path fill="url(#wave2)">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="
+          M0,112 C280,138 520,76 780,112 C980,136 1100,88 1200,108 L1200,165 L0,165 Z;
+          M0,102 C260,74 520,136 780,98 C980,74 1100,126 1200,96 L1200,165 L0,165 Z;
+          M0,112 C280,138 520,76 780,112 C980,136 1100,88 1200,108 L1200,165 L0,165 Z" />
+    </path>
+
+    <text x="600" y="54" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#f8fafc" letter-spacing="-0.3">
+      🛡️ Find_out · Evidence-First Digital Risk Protection
+    </text>
+    <text x="600" y="82" text-anchor="middle" class="mono" font-size="12.5" fill="#93c5fd">
+      Protect Official Brands  ·  Expose Impersonators  ·  Zero False Alarms  ·  Built by Pandrala Dharma Kovidh
+    </text>
+    <text x="600" y="142" text-anchor="middle" class="mono" font-size="11.5" fill="#cbd5e1">
+      ★ Star this repository if Find_out inspired your cybersecurity workflow  ·  findout-henna.vercel.app
+    </text>
+
+    <rect x="1" y="1" width="1198" height="163" rx="20" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  </g>
+</svg>

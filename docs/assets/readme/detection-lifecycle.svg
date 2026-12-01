@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Rulebook v2 Detection Lifecycle and Composite Risk Gauge">
+  <defs>
+    <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes stateGlow {
+        0%, 100% { stroke-opacity: 0.4; }
+        50% { stroke-opacity: 1; }
+      }
+      .sg1 { animation: stateGlow 3s infinite 0s; }
+      .sg2 { animation: stateGlow 3s infinite 0.7s; }
+      .sg3 { animation: stateGlow 3s infinite 1.4s; }
+      .sg4 { animation: stateGlow 3s infinite 2.1s; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="318" rx="20" fill="#040814" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- LEFT PANEL: Composite Risk Gauge + 8x8 Logo Hash (width 475) -->
+  <g transform="translate(24, 22)">
+    <rect x="0" y="0" width="468" height="276" rx="14" fill="#091022" stroke="#1e293b" stroke-width="1.2" />
+    <text x="20" y="28" class="sans" font-size="15" font-weight="800" fill="#f8fafc">🎯 Coverage-Aware Gauge &amp; 8×8 aHash</text>
+    <text x="20" y="46" class="mono" font-size="10.5" fill="#94a3b8">Overall 0-100 risk + 64-bit perceptual logo matching</text>
+
+    <!-- Semicircle Track -->
+    <path d="M 79 196 A 86 86 0 0 1 251 196" fill="none" stroke="#1e293b" stroke-width="16" stroke-linecap="round" />
+    <!-- Active Arc (89/100) -->
+    <path d="M 79 196 A 86 86 0 0 1 245.9 166.9" fill="none" stroke="url(#gaugeGrad)" stroke-width="16" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="0">
+      <animate attributeName="stroke-dashoffset" values="260;0;0" keyTimes="0;0.35;1" dur="5s" repeatCount="indefinite" />
+    </path>
+    <text x="165" y="174" text-anchor="middle" class="sans" font-size="34" font-weight="800" fill="#f8fafc">89</text>
+    <text x="165" y="196" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#fda4af">CRITICAL RISK</text>
+    <text x="165" y="220" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8">Confidence: 84% · 4/5 Signals</text>
+
+    <!-- Mini 5-factor bars -->
+    <text x="20" y="244" class="mono" font-size="10" fill="#7dd3fc">Brand 34% · ThreatIntel 26% · AI 16% · URL 12% · Social 12%</text>
+    <rect x="20" y="252" width="290" height="6" rx="3" fill="#1e293b" />
+    <rect x="20" y="252" width="256" height="6" rx="3" fill="url(#gaugeGrad)" />
+
+    <!-- 8x8 Perceptual Logo Grid -->
+    <text x="332" y="164" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8">64-BIT LOGO aHASH</text>
+    <text x="332" y="180" class="mono" font-size="10" fill="#34d399">96% Pixel Similarity</text>
+    <rect x="356" y="198" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="367" y="198" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="378" y="198" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="389" y="198" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="400" y="198" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="411" y="198" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="422" y="198" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="433" y="198" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="356" y="209" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="367" y="209" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="378" y="209" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="389" y="209" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="400" y="209" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="411" y="209" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="422" y="209" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="433" y="209" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="356" y="220" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="367" y="220" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="378" y="220" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="389" y="220" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="400" y="220" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="411" y="220" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="422" y="220" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="433" y="220" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="356" y="231" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="367" y="231" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="378" y="231" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="389" y="231" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="400" y="231" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="411" y="231" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="422" y="231" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="433" y="231" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="356" y="242" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="367" y="242" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="378" y="242" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="389" y="242" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="400" y="242" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="411" y="242" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="422" y="242" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="433" y="242" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="356" y="253" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="367" y="253" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="378" y="253" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="389" y="253" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="400" y="253" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="411" y="253" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="422" y="253" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="433" y="253" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="356" y="264" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="367" y="264" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="378" y="264" width="9.5" height="9.5" rx="1.5" fill="#38bdf8" /><rect x="389" y="264" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="400" y="264" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="411" y="264" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="422" y="264" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="433" y="264" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="356" y="275" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="367" y="275" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="378" y="275" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="389" y="275" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="400" y="275" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="411" y="275" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="422" y="275" width="9.5" height="9.5" rx="1.5" fill="#0f172a" /><rect x="433" y="275" width="9.5" height="9.5" rx="1.5" fill="#0f172a" />
+  </g>
+
+  <!-- RIGHT PANEL: Rulebook v2 Lifecycle State Machine (width 660) -->
+  <g transform="translate(512, 22)">
+    <rect x="0" y="0" width="664" height="276" rx="14" fill="#091022" stroke="#1e293b" stroke-width="1.2" />
+    <text x="20" y="28" class="sans" font-size="15" font-weight="800" fill="#f8fafc">🧾 Rulebook v2 Detection Record Lifecycle &amp; Audit</text>
+    <text x="20" y="46" class="mono" font-size="10.5" fill="#94a3b8">5 mandatory fields: Source · Suspected Asset · Plain-English Evidence · Score · Status</text>
+
+    <!-- State Machine Boxes -->
+    <rect x="20" y="84" width="112" height="52" rx="10" fill="#0c243d" stroke="#38bdf8" stroke-width="1.6" class="sg1" />
+    <text x="76" y="108" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#7dd3fc">NEW</text>
+    <text x="76" y="124" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">Auto-queued</text>
+
+    <line x1="132" y1="110" x2="168" y2="110" stroke="#38bdf8" stroke-width="2" />
+
+    <rect x="168" y="84" width="144" height="52" rx="10" fill="#231705" stroke="#f59e0b" stroke-width="1.6" class="sg2" />
+    <text x="240" y="108" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#fcd34d">UNDER_REVIEW</text>
+    <text x="240" y="124" text-anchor="middle" class="mono" font-size="9.5" fill="#fde68a">Priority top-8</text>
+
+    <line x1="312" y1="98" x2="356" y2="78" stroke="#f43f5e" stroke-width="2" />
+    <line x1="312" y1="122" x2="356" y2="142" stroke="#10b981" stroke-width="2" />
+
+    <rect x="356" y="54" width="138" height="46" rx="10" fill="#240813" stroke="#f43f5e" stroke-width="1.6" class="sg3" />
+    <text x="425" y="76" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#fda4af">CONFIRMED</text>
+    <text x="425" y="91" text-anchor="middle" class="mono" font-size="9.5" fill="#fecdd3">Takedown draft</text>
+
+    <rect x="356" y="120" width="138" height="46" rx="10" fill="#052018" stroke="#10b981" stroke-width="1.6" class="sg3" />
+    <text x="425" y="142" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#6ee7b7">FALSE_POSITIVE</text>
+    <text x="425" y="157" text-anchor="middle" class="mono" font-size="9.5" fill="#a7f3d0">Dismissed</text>
+
+    <line x1="494" y1="78" x2="532" y2="102" stroke="#94a3b8" stroke-width="2" />
+    <line x1="494" y1="142" x2="532" y2="118" stroke="#94a3b8" stroke-width="2" />
+
+    <rect x="532" y="84" width="112" height="52" rx="10" fill="#111827" stroke="#6366f1" stroke-width="1.6" class="sg4" />
+    <text x="588" y="108" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#c7d2fe">CLOSED</text>
+    <text x="588" y="124" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">Archived</text>
+
+    <!-- Travelling State Dot -->
+    <circle r="4.5" fill="#38bdf8">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 76 110 L 240 110 L 425 77 L 588 110" />
+    </circle>
+
+    <!-- Audit & Invariant Footer Boxes -->
+    <rect x="20" y="186" width="304" height="72" rx="10" fill="#0f172a" stroke="#1e293b" />
+    <text x="34" y="208" class="sans" font-size="12.5" font-weight="700" fill="#e2e8f0">🔏 Immutable Analyst Audit Log</text>
+    <text x="34" y="226" class="mono" font-size="10.5" fill="#94a3b8">detection_record_events records actor,</text>
+    <text x="34" y="242" class="mono" font-size="10.5" fill="#7dd3fc">from_status → to_status, note &amp; timestamp</text>
+
+    <rect x="340" y="186" width="304" height="72" rx="10" fill="#052018" stroke="#10b981" stroke-opacity="0.45" />
+    <text x="354" y="208" class="sans" font-size="12.5" font-weight="700" fill="#6ee7b7">🛡️ One-Time High-Risk Alerts</text>
+    <text x="354" y="226" class="mono" font-size="10.5" fill="#a7f3d0">Unique dedupe_key prevents alert fatigue;</text>
+    <text x="354" y="242" class="mono" font-size="10.5" fill="#d1fae5">CONFIRMED on official asset = HTTP 400!</text>
+  </g>
+</svg>

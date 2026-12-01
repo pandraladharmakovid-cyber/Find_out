@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-label="Find_out End-to-End Architecture Pipeline">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#091124" />
+      <stop offset="100%" stop-color="#040814" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -28; }
+      }
+      .wire { stroke-dasharray: 8 6; animation: dashFlow 1.4s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="458" rx="20" fill="url(#archBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="36" y="40" class="sans" font-size="20" font-weight="800" fill="#f8fafc">⚡ End-to-End Evidence &amp; Exclusion Architecture</text>
+  <text x="36" y="61" class="mono" font-size="12" fill="#64748b">Live multi-source discovery  →  SSRF-safe ingestion  →  verified asset exclusion  →  noisy-OR risk  →  Rulebook v2 &amp; Resend</text>
+
+  <!-- Animated Connection Wires -->
+  <path id="w1" d="M 236 245 C 256 245, 258 245, 278 245" fill="none" stroke="#38bdf8" stroke-width="2" class="wire" />
+  <path id="w2" d="M 476 245 C 496 245, 498 185, 518 185" fill="none" stroke="#10b981" stroke-width="2" class="wire" />
+  <path id="w3" d="M 476 245 C 496 245, 498 315, 518 315" fill="none" stroke="#f43f5e" stroke-width="2" class="wire" />
+  <path id="w4" d="M 716 315 C 736 315, 738 255, 758 255" fill="none" stroke="#f59e0b" stroke-width="2" class="wire" />
+  <path id="w5" d="M 956 255 C 976 255, 978 255, 996 255" fill="none" stroke="#818cf8" stroke-width="2" class="wire" />
+
+  <!-- Travelling Glowing Data Packets -->
+  <circle r="4.5" fill="#38bdf8">
+    <animateMotion dur="1.8s" repeatCount="indefinite" path="M 236 245 C 256 245, 258 245, 278 245" />
+  </circle>
+  <circle r="4.5" fill="#10b981">
+    <animateMotion dur="2.1s" repeatCount="indefinite" path="M 476 245 C 496 245, 498 185, 518 185" />
+  </circle>
+  <circle r="4.5" fill="#f43f5e">
+    <animateMotion dur="2.1s" begin="0.6s" repeatCount="indefinite" path="M 476 245 C 496 245, 498 315, 518 315" />
+  </circle>
+  <circle r="4.5" fill="#f59e0b">
+    <animateMotion dur="1.9s" begin="0.4s" repeatCount="indefinite" path="M 716 315 C 736 315, 738 255, 758 255" />
+  </circle>
+  <circle r="4.5" fill="#a855f7">
+    <animateMotion dur="1.9s" begin="0.9s" repeatCount="indefinite" path="M 956 255 C 976 255, 978 255, 996 255" />
+  </circle>
+
+  <!-- =================================================================== -->
+  <!-- STAGE 1: 9 EXTERNAL SOURCES                                         -->
+  <!-- =================================================================== -->
+  <g transform="translate(32, 86)">
+    <rect x="0" y="0" width="204" height="338" rx="14" fill="#081121" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="1.4" />
+    <rect x="12" y="12" width="180" height="26" rx="7" fill="#0c243d" />
+    <text x="102" y="29" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#38bdf8">1 · 9 INTEL SOURCES</text>
+
+    <rect x="12" y="48" width="180" height="46" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="67" class="sans" font-size="12.5" font-weight="700" fill="#e2e8f0">🌐 crt.sh CT &amp; Live DNS</text>
+    <text x="22" y="84" class="mono" font-size="10.5" fill="#94a3b8">TLS certs + public IP probe</text>
+
+    <rect x="12" y="102" width="180" height="46" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="121" class="sans" font-size="12.5" font-weight="700" fill="#e2e8f0">💬 Bluesky &amp; YouTube</text>
+    <text x="22" y="138" class="mono" font-size="10.5" fill="#94a3b8">Social handles, posts, videos</text>
+
+    <rect x="12" y="156" width="180" height="46" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="175" class="sans" font-size="12.5" font-weight="700" fill="#e2e8f0">📱 Apple &amp; Google Play</text>
+    <text x="22" y="192" class="mono" font-size="10.5" fill="#94a3b8">Bundle IDs, icons, publishers</text>
+
+    <rect x="12" y="210" width="180" height="46" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="229" class="sans" font-size="12.5" font-weight="700" fill="#e2e8f0">🛡️ SafeBrowsing/URLhaus</text>
+    <text x="22" y="246" class="mono" font-size="10.5" fill="#94a3b8">Phishing &amp; malware feeds</text>
+
+    <rect x="12" y="264" width="180" height="58" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="283" class="sans" font-size="12.5" font-weight="700" fill="#e2e8f0">⚡ CISA KEV Threat Feed</text>
+    <text x="22" y="300" class="mono" font-size="10.5" fill="#10b981">● No API key needed</text>
+    <text x="22" y="314" class="mono" font-size="10" fill="#64748b">Unconfigured != clean</text>
+  </g>
+
+  <!-- =================================================================== -->
+  <!-- STAGE 2: INGESTION & VISUAL / LEXICAL MATCHING                      -->
+  <!-- =================================================================== -->
+  <g transform="translate(276, 86)">
+    <rect x="0" y="0" width="200" height="338" rx="14" fill="#081121" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.4" />
+    <rect x="12" y="12" width="176" height="26" rx="7" fill="#0c243d" />
+    <text x="100" y="29" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#7dd3fc">2 · NORMALIZE &amp; HASH</text>
+
+    <rect x="12" y="50" width="176" height="62" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="70" class="sans" font-size="12.5" font-weight="700" fill="#f8fafc">🔒 SSRF-Pinned HTTPS</text>
+    <text x="22" y="87" class="mono" font-size="10.5" fill="#94a3b8">Blocks RFC1918 / loopback</text>
+    <text x="22" y="102" class="mono" font-size="10.5" fill="#94a3b8">Re-validates every hop</text>
+
+    <rect x="12" y="124" width="176" height="62" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="144" class="sans" font-size="12.5" font-weight="700" fill="#f8fafc">🔤 Look-Alike Engine</text>
+    <text x="22" y="161" class="mono" font-size="10.5" fill="#94a3b8">Homoglyphs · typosquats</text>
+    <text x="22" y="176" class="mono" font-size="10.5" fill="#94a3b8">Deceptive affixes (-login)</text>
+
+    <rect x="12" y="198" width="176" height="62" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="218" class="sans" font-size="12.5" font-weight="700" fill="#f8fafc">🖼️ 8×8 Logo Similarity</text>
+    <text x="22" y="235" class="mono" font-size="10.5" fill="#94a3b8">64-bit perceptual aHash</text>
+    <text x="22" y="250" class="mono" font-size="10.5" fill="#94a3b8">Decoded pixels via sharp</text>
+
+    <rect x="12" y="272" width="176" height="52" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="292" class="sans" font-size="12.5" font-weight="700" fill="#f8fafc">🌐 Domain Logo Stream</text>
+    <text x="22" y="309" class="mono" font-size="10.5" fill="#38bdf8">6h cache · hotlink-safe</text>
+  </g>
+
+  <!-- =================================================================== -->
+  <!-- STAGE 3: ZERO-FALSE-ALARM EXCLUSION GATE                            -->
+  <!-- =================================================================== -->
+  <g transform="translate(516, 86)">
+    <rect x="0" y="0" width="200" height="338" rx="14" fill="#081121" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.4" />
+    <rect x="12" y="12" width="176" height="26" rx="7" fill="#06281e" />
+    <text x="100" y="29" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#34d399">3 · EXCLUSION GATE</text>
+
+    <!-- Verified Official Branch -->
+    <rect x="12" y="52" width="176" height="114" rx="10" fill="#052018" stroke="#10b981" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite" />
+    </rect>
+    <text x="22" y="74" class="sans" font-size="12.5" font-weight="700" fill="#6ee7b7">✓ Official Asset Match</text>
+    <text x="22" y="93" class="mono" font-size="10.5" fill="#a7f3d0">DNS TXT / .well-known</text>
+    <text x="22" y="109" class="mono" font-size="10.5" fill="#a7f3d0">Exact Bundle / Handle ID</text>
+    <rect x="22" y="122" width="156" height="30" rx="6" fill="#064e3b" />
+    <text x="100" y="141" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#ecfdf5">SCORE = 0 · AUTO-CLOSED</text>
+
+    <!-- Suspect Branch -->
+    <rect x="12" y="182" width="176" height="140" rx="10" fill="#1d0912" stroke="#f43f5e" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="2.4s" repeatCount="indefinite" />
+    </rect>
+    <text x="22" y="204" class="sans" font-size="12.5" font-weight="700" fill="#fda4af">⚠ Unverified / Suspect</text>
+    <text x="22" y="223" class="mono" font-size="10.5" fill="#fecdd3">Self-approval blocked (403)</text>
+    <text x="22" y="239" class="mono" font-size="10.5" fill="#fecdd3">Publisher mismatch check</text>
+    <text x="22" y="255" class="mono" font-size="10.5" fill="#fecdd3">Corroborating signal check</text>
+    <rect x="22" y="274" width="156" height="34" rx="6" fill="#4c0519" />
+    <text x="100" y="295" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#ffe4e6">→ PASS TO RISK ENGINE</text>
+  </g>
+
+  <!-- =================================================================== -->
+  <!-- STAGE 4: COMPOSITE RISK & AI COPILOT                                -->
+  <!-- =================================================================== -->
+  <g transform="translate(756, 86)">
+    <rect x="0" y="0" width="200" height="338" rx="14" fill="#081121" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.4" />
+    <rect x="12" y="12" width="176" height="26" rx="7" fill="#2b1c06" />
+    <text x="100" y="29" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#fbbf24">4 · RISK &amp; AI ENGINE</text>
+
+    <rect x="12" y="50" width="176" height="104" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="70" class="sans" font-size="12.5" font-weight="700" fill="#f8fafc">📊 5-Factor Noisy-OR</text>
+    <text x="22" y="88" class="mono" font-size="10.5" fill="#fcd34d">34% Brand · 26% Intel</text>
+    <text x="22" y="104" class="mono" font-size="10.5" fill="#fcd34d">16% AI · 12% URL · 12% Soc</text>
+    <text x="22" y="122" class="mono" font-size="10" fill="#94a3b8">Missing feeds cut confidence,</text>
+    <text x="22" y="136" class="mono" font-size="10" fill="#94a3b8">never dilute risk score!</text>
+
+    <rect x="12" y="166" width="176" height="74" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="22" y="186" class="sans" font-size="12.5" font-weight="700" fill="#f8fafc">🧠 Gemini 2.5 Flash</text>
+    <text x="22" y="204" class="mono" font-size="10.5" fill="#94a3b8">Semantic phishing verdict</text>
+    <text x="22" y="220" class="mono" font-size="10.5" fill="#94a3b8">+ fallback model chain</text>
+
+    <rect x="12" y="252" width="176" height="72" rx="8" fill="#0f172a" stroke="#6366f1" stroke-opacity="0.5" />
+    <text x="22" y="272" class="sans" font-size="12.5" font-weight="700" fill="#c7d2fe">🤖 AI Agent Copilot</text>
+    <text x="22" y="290" class="mono" font-size="10.5" fill="#a5b4fc">Claude Sonnet 4.5 · 15 tools</text>
+    <text x="22" y="306" class="mono" font-size="10.5" fill="#34d399">+ Deterministic fallback</text>
+  </g>
+
+  <!-- =================================================================== -->
+  <!-- STAGE 5: ACTION, ALERTS & POSTGRESQL                                -->
+  <!-- =================================================================== -->
+  <g transform="translate(996, 86)">
+    <rect x="0" y="0" width="172" height="338" rx="14" fill="#081121" stroke="#818cf8" stroke-opacity="0.5" stroke-width="1.4" />
+    <rect x="12" y="12" width="148" height="26" rx="7" fill="#1e1b4b" />
+    <text x="86" y="29" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#a5b4fc">5 · SOC &amp; AUDIT</text>
+
+    <rect x="12" y="50" width="148" height="56" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="20" y="70" class="sans" font-size="12" font-weight="700" fill="#f8fafc">📋 Rulebook v2</text>
+    <text x="20" y="88" class="mono" font-size="10" fill="#94a3b8">Priority queue + audit</text>
+
+    <rect x="12" y="116" width="148" height="56" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="20" y="136" class="sans" font-size="12" font-weight="700" fill="#fda4af">🛡️ Brand Guard</text>
+    <text x="20" y="154" class="mono" font-size="10" fill="#94a3b8">Popup + Resend email</text>
+
+    <rect x="12" y="182" width="148" height="56" rx="8" fill="#0f172a" stroke="#1e293b" />
+    <text x="20" y="202" class="sans" font-size="12" font-weight="700" fill="#f8fafc">📄 Takedown Drafts</text>
+    <text x="20" y="220" class="mono" font-size="10" fill="#94a3b8">Verbatim evidence</text>
+
+    <rect x="12" y="248" width="148" height="76" rx="8" fill="#111827" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="20" y="268" class="sans" font-size="12" font-weight="700" fill="#7dd3fc">🗄️ PostgreSQL 16</text>
+    <text x="20" y="286" class="mono" font-size="10" fill="#cbd5e1">28 Auto-Init Tables</text>
+    <text x="20" y="302" class="mono" font-size="10" fill="#34d399">+ PGlite WASM Demo</text>
+  </g>
+</svg>

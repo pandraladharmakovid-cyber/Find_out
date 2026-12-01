@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="External Brand Watch Continuous Internet Discovery">
+  <defs>
+    <linearGradient id="ewBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040814" />
+      <stop offset="100%" stop-color="#0b1326" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes dashMove { to { stroke-dashoffset: -24; } }
+      .flow { stroke-dasharray: 7 5; animation: dashMove 1.2s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="348" rx="20" fill="url(#ewBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Title -->
+  <text x="34" y="38" class="sans" font-size="19" font-weight="800" fill="#f8fafc">🌐 External Brand Watch — Autonomous Internet-Wide Impersonation Hunting</text>
+  <rect x="930" y="18" width="236" height="26" rx="13" fill="#052e22" stroke="#10b981" stroke-width="1" />
+  <circle cx="948" cy="31" r="4" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite" />
+  </circle>
+  <text x="960" y="35" class="mono" font-size="11" font-weight="700" fill="#6ee7b7">SCHEDULER · EVERY 60 MIN</text>
+
+  <!-- LEFT: External Discovery Scheduler -->
+  <g transform="translate(34, 62)">
+    <rect x="0" y="0" width="318" height="260" rx="14" fill="#091122" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.3" />
+    <text x="18" y="28" class="sans" font-size="14" font-weight="700" fill="#7dd3fc">1. Multi-Source Internet Sweep</text>
+    <text x="18" y="46" class="mono" font-size="10.5" fill="#94a3b8">Auto-runs on brand registration &amp; schedule</text>
+
+    <rect x="16" y="60" width="286" height="34" rx="7" fill="#0f172a" stroke="#1e293b" />
+    <circle cx="30" cy="77" r="4" fill="#10b981" />
+    <text x="42" y="81" class="mono" font-size="11.5" fill="#e2e8f0">crt.sh TLS Certificate Logs</text>
+
+    <rect x="16" y="102" width="286" height="34" rx="7" fill="#0f172a" stroke="#1e293b" />
+    <circle cx="30" cy="119" r="4" fill="#10b981" />
+    <text x="42" y="123" class="mono" font-size="11.5" fill="#e2e8f0">Public DNS Permutation Probe</text>
+
+    <rect x="16" y="144" width="286" height="34" rx="7" fill="#0f172a" stroke="#1e293b" />
+    <circle cx="30" cy="161" r="4" fill="#10b981" />
+    <text x="42" y="165" class="mono" font-size="11.5" fill="#e2e8f0">Apple App Store &amp; Google Play</text>
+
+    <rect x="16" y="186" width="286" height="34" rx="7" fill="#0f172a" stroke="#1e293b" />
+    <circle cx="30" cy="203" r="4" fill="#38bdf8" />
+    <text x="42" y="207" class="mono" font-size="11.5" fill="#e2e8f0">Bluesky · YouTube · Threat Intel</text>
+
+    <text x="18" y="242" class="mono" font-size="10.5" fill="#64748b">NXDOMAIN &amp; private IPs dropped immediately</text>
+  </g>
+
+  <!-- Wires from Left to Center -->
+  <path d="M 352 126 L 418 112" fill="none" stroke="#10b981" stroke-width="2" class="flow" />
+  <path d="M 352 190 L 418 190" fill="none" stroke="#f59e0b" stroke-width="2" class="flow" />
+  <path d="M 352 254 L 418 268" fill="none" stroke="#f43f5e" stroke-width="2" class="flow" />
+
+  <circle r="4.5" fill="#10b981"><animateMotion dur="1.8s" repeatCount="indefinite" path="M 352 126 L 418 112" /></circle>
+  <circle r="4.5" fill="#f59e0b"><animateMotion dur="1.8s" begin="0.5s" repeatCount="indefinite" path="M 352 190 L 418 190" /></circle>
+  <circle r="4.5" fill="#f43f5e"><animateMotion dur="1.8s" begin="1.0s" repeatCount="indefinite" path="M 352 254 L 418 268" /></circle>
+
+  <!-- CENTER: Corroborating Abuse Signal Gate -->
+  <g transform="translate(418, 62)">
+    <rect x="0" y="0" width="406" height="260" rx="14" fill="#091122" stroke="#6366f1" stroke-opacity="0.45" stroke-width="1.3" />
+    <text x="18" y="28" class="sans" font-size="14" font-weight="700" fill="#c7d2fe">2. Corroboration &amp; Anti-False-Alarm Gate</text>
+
+    <!-- Lane 1: Official -->
+    <rect x="16" y="44" width="374" height="60" rx="9" fill="#052018" stroke="#10b981" stroke-opacity="0.6" />
+    <text x="28" y="66" class="mono" font-size="12" font-weight="700" fill="#6ee7b7">auth.cloudshield.io</text>
+    <rect x="242" y="50" width="136" height="22" rx="6" fill="#064e3b" />
+    <text x="310" y="65" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#d1fae5">OFFICIAL EXCLUDED</text>
+    <text x="28" y="88" class="sans" font-size="11.5" fill="#a7f3d0">Official brand domain match → Score 0 · Excluded</text>
+
+    <!-- Lane 2: Bare Similarity Only -->
+    <rect x="16" y="114" width="374" height="60" rx="9" fill="#211805" stroke="#f59e0b" stroke-opacity="0.6" />
+    <text x="28" y="136" class="mono" font-size="12" font-weight="700" fill="#fcd34d">cloudshie1d.org</text>
+    <rect x="230" y="120" width="148" height="22" rx="6" fill="#451a03" />
+    <text x="304" y="135" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#fde68a">SCORE &lt;= 55 · NO SPAM</text>
+    <text x="28" y="158" class="sans" font-size="11.5" fill="#fde68a">Bare similarity, 0 abuse signals → Review only</text>
+
+    <!-- Lane 3: Corroborated Impersonation -->
+    <rect x="16" y="184" width="374" height="62" rx="9" fill="#240813" stroke="#f43f5e" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" />
+    </rect>
+    <text x="28" y="206" class="mono" font-size="12" font-weight="700" fill="#fda4af">cloudshie1d-login.top</text>
+    <rect x="228" y="190" width="150" height="22" rx="6" fill="#881337" />
+    <text x="303" y="205" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#ffe4e6">CRITICAL 92 · ALERT!</text>
+    <text x="28" y="229" class="sans" font-size="11.5" fill="#fecdd3">Homoglyph + '-login' affix + '.top' → Escalated!</text>
+  </g>
+
+  <!-- Wire from Lane 3 to Right Alert Card -->
+  <path d="M 824 276 C 856 276, 856 192, 886 192" fill="none" stroke="#f43f5e" stroke-width="2.2" class="flow" />
+  <circle r="5" fill="#f43f5e"><animateMotion dur="1.6s" repeatCount="indefinite" path="M 824 276 C 856 276, 856 192, 886 192" /></circle>
+
+  <!-- RIGHT: Deduplicated Alert + Resend Notification -->
+  <g transform="translate(886, 62)">
+    <rect x="0" y="0" width="280" height="260" rx="14" fill="#091122" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="1.3" />
+    <text x="18" y="28" class="sans" font-size="14" font-weight="700" fill="#fda4af">3. Deduplicated Dispatch</text>
+
+    <rect x="16" y="46" width="248" height="62" rx="9" fill="#0f172a" stroke="#1e293b" />
+    <text x="28" y="68" class="sans" font-size="12.5" font-weight="700" fill="#f8fafc">✉️ Resend Brand Email</text>
+    <text x="28" y="86" class="mono" font-size="10.5" fill="#34d399">To: soc@cloudshield.io · SENT</text>
+    <text x="28" y="100" class="mono" font-size="10" fill="#94a3b8">HTML + plain-text evidence</text>
+
+    <rect x="16" y="118" width="248" height="62" rx="9" fill="#0f172a" stroke="#1e293b" />
+    <text x="28" y="140" class="sans" font-size="12.5" font-weight="700" fill="#f8fafc">🔁 Dedupe Ledger Guard</text>
+    <text x="28" y="158" class="mono" font-size="10.5" fill="#7dd3fc">external_watch_notifications</text>
+    <text x="28" y="172" class="mono" font-size="10" fill="#94a3b8">Repeat scan = 0 duplicate emails</text>
+
+    <rect x="16" y="190" width="248" height="54" rx="9" fill="#052018" stroke="#10b981" stroke-opacity="0.45" />
+    <text x="28" y="212" class="sans" font-size="12" font-weight="700" fill="#6ee7b7">🛡️ Human-in-the-Loop Safe</text>
+    <text x="28" y="230" class="mono" font-size="10" fill="#a7f3d0">Never auto-files 3rd-party takedowns</text>
+  </g>
+</svg>
