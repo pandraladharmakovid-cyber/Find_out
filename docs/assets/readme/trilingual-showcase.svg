@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="1200" height="205" role="img" aria-label="Trilingual Localization Showcase: English, Hindi, Telugu">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Devanagari', 'Noto Sans Telugu', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes langHighlight1 {
+        0%, 30% { stroke: #38bdf8; stroke-width: 2; }
+        34%, 100% { stroke: #1e293b; stroke-width: 1.2; }
+      }
+      @keyframes langHighlight2 {
+        0%, 32% { stroke: #1e293b; stroke-width: 1.2; }
+        35%, 65% { stroke: #f59e0b; stroke-width: 2; }
+        69%, 100% { stroke: #1e293b; stroke-width: 1.2; }
+      }
+      @keyframes langHighlight3 {
+        0%, 66% { stroke: #1e293b; stroke-width: 1.2; }
+        70%, 98% { stroke: #10b981; stroke-width: 2; }
+        100% { stroke: #1e293b; stroke-width: 1.2; }
+      }
+      .l1 { animation: langHighlight1 9s infinite; }
+      .l2 { animation: langHighlight2 9s infinite; }
+      .l3 { animation: langHighlight3 9s infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="203" rx="20" fill="#040814" stroke="#1e293b" stroke-width="1.5" />
+
+  <text x="34" y="36" class="sans" font-size="18" font-weight="800" fill="#f8fafc">🌏 Native Trilingual Interface — 286 / 286 Keys with 100% Parity</text>
+  <rect x="932" y="16" width="234" height="26" rx="13" fill="#0f172a" stroke="#334155" />
+  <text x="1049" y="33" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#7dd3fc">en.json · hi.json · te.json</text>
+
+  <!-- English -->
+  <g transform="translate(34, 56)">
+    <rect x="0" y="0" width="362" height="128" rx="14" fill="#091022" class="l1" />
+    <rect x="16" y="14" width="88" height="22" rx="6" fill="#0c243d" />
+    <text x="60" y="29" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8">ENGLISH · EN</text>
+    <text x="16" y="58" class="sans" font-size="15" font-weight="700" fill="#f8fafc">Threat Intelligence Dashboard</text>
+    <text x="16" y="81" class="sans" font-size="12" fill="#cbd5e1">Digital Risk Protection · AI Copilot · Detections</text>
+    <text x="16" y="106" class="mono" font-size="10.5" fill="#94a3b8">286 localized UI &amp; AI copilot keys</text>
+  </g>
+
+  <!-- Hindi -->
+  <g transform="translate(419, 56)">
+    <rect x="0" y="0" width="362" height="128" rx="14" fill="#091022" class="l2" />
+    <rect x="16" y="14" width="96" height="22" rx="6" fill="#2b1c06" />
+    <text x="64" y="29" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#fbbf24">HINDI · हिन्दी</text>
+    <text x="16" y="58" class="sans" font-size="15" font-weight="700" fill="#f8fafc">खतरा खुफिया डैशबोर्ड</text>
+    <text x="16" y="81" class="sans" font-size="12" fill="#cbd5e1">डिजिटल जोखिम सुरक्षा · एआई कोपायलट · बाहरी निगरानी</text>
+    <text x="16" y="106" class="mono" font-size="10.5" fill="#94a3b8">286 localized UI &amp; AI copilot keys</text>
+  </g>
+
+  <!-- Telugu -->
+  <g transform="translate(804, 56)">
+    <rect x="0" y="0" width="362" height="128" rx="14" fill="#091022" class="l3" />
+    <rect x="16" y="14" width="104" height="22" rx="6" fill="#052e22" />
+    <text x="68" y="29" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#34d399">TELUGU · తెలుగు</text>
+    <text x="16" y="58" class="sans" font-size="15" font-weight="700" fill="#f8fafc">ముప్పుల సమాచార డాష్‌బోర్డ్</text>
+    <text x="16" y="81" class="sans" font-size="12" fill="#cbd5e1">డిజిటల్ రిస్క్ రక్షణ · ఏఐ కోపైలట్ · బాహ్య నిఘా</text>
+    <text x="16" y="106" class="mono" font-size="10.5" fill="#94a3b8">286 localized UI &amp; AI copilot keys</text>
+  </g>
+</svg>

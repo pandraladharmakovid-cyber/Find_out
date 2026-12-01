@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 26" width="1200" height="26" role="presentation">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0" />
+      <stop offset="20%" stop-color="#1e3a8a" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="80%" stop-color="#6366f1" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="13" x2="1160" y2="13" stroke="url(#divLine)" stroke-width="1.5" />
+  <rect x="-180" y="11" width="180" height="4" rx="2" fill="url(#pulseBeam)">
+    <animate attributeName="x" from="-180" to="1200" dur="3.8s" repeatCount="indefinite" />
+  </rect>
+  <circle cx="600" cy="13" r="4" fill="#38bdf8">
+    <animate attributeName="r" values="3.5;6;3.5" dur="2.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="580" cy="13" r="2" fill="#6366f1" />
+  <circle cx="620" cy="13" r="2" fill="#10b981" />
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="Find_out AI Copilot Live Chat and Module Diagnostics">
+  <defs>
+    <linearGradient id="cpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050917" />
+      <stop offset="100%" stop-color="#0c1328" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes dot1 { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+      @keyframes dot2 { 0%, 80%, 100% { opacity: 0.25; } 55% { opacity: 1; } }
+      @keyframes dot3 { 0%, 80%, 100% { opacity: 0.25; } 70% { opacity: 1; } }
+      .d1 { animation: dot1 1.6s infinite; }
+      .d2 { animation: dot2 1.6s infinite; }
+      .d3 { animation: dot3 1.6s infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="348" rx="20" fill="url(#cpBg)" stroke="#312e81" stroke-width="1.6" />
+
+  <!-- Top Bar -->
+  <rect x="24" y="20" width="1152" height="46" rx="12" fill="#0f172a" stroke="#1e293b" />
+  <circle cx="48" cy="43" r="11" fill="#4f46e5" fill-opacity="0.25" stroke="#818cf8" />
+  <text x="48" y="47" text-anchor="middle" class="sans" font-size="12" font-weight="800" fill="#c7d2fe">AI</text>
+  <text x="68" y="48" class="sans" font-size="15" font-weight="800" fill="#f8fafc">Find_out SOC Copilot</text>
+
+  <rect x="250" y="30" width="274" height="26" rx="13" fill="#1e1b4b" stroke="#6366f1" stroke-width="1" />
+  <text x="387" y="47" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#a5b4fc">⚡ LLM · claude-sonnet-4.5 · 780ms</text>
+
+  <rect x="536" y="30" width="224" height="26" rx="13" fill="#052e22" stroke="#10b981" stroke-width="1" />
+  <text x="648" y="47" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#6ee7b7">15 LIVE PLATFORM TOOLS</text>
+
+  <rect x="920" y="30" width="240" height="26" rx="13" fill="#0f172a" stroke="#334155" />
+  <circle cx="938" cy="43" r="3.5" fill="#38bdf8" class="d1" />
+  <circle cx="950" cy="43" r="3.5" fill="#38bdf8" class="d2" />
+  <circle cx="962" cy="43" r="3.5" fill="#38bdf8" class="d3" />
+  <text x="976" y="47" class="mono" font-size="10.5" fill="#93c5fd">Live Snapshot Connected</text>
+
+  <!-- Module Health Chips Row -->
+  <g transform="translate(24, 78)">
+    <rect x="0" y="0" width="166" height="26" rx="8" fill="#052018" stroke="#10b981" stroke-opacity="0.4" />
+    <text x="83" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#6ee7b7">● PostgreSQL: working</text>
+
+    <rect x="176" y="0" width="168" height="26" rx="8" fill="#052018" stroke="#10b981" stroke-opacity="0.4" />
+    <text x="260" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#6ee7b7">● Logo Engine: working</text>
+
+    <rect x="354" y="0" width="168" height="26" rx="8" fill="#052018" stroke="#10b981" stroke-opacity="0.4" />
+    <text x="438" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#6ee7b7">● Risk Engine: working</text>
+
+    <rect x="532" y="0" width="158" height="26" rx="8" fill="#052018" stroke="#10b981" stroke-opacity="0.4" />
+    <text x="611" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#6ee7b7">● CISA KEV: working</text>
+
+    <rect x="700" y="0" width="218" height="26" rx="8" fill="#1e293b" stroke="#475569" />
+    <text x="809" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">○ URLhaus: no key (honest)</text>
+
+    <rect x="928" y="0" width="224" height="26" rx="8" fill="#1e293b" stroke="#475569" />
+    <text x="1040" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">○ SafeBrowsing: no key</text>
+  </g>
+
+  <!-- User Message Bubble -->
+  <g transform="translate(490, 118)">
+    <rect x="0" y="0" width="686" height="42" rx="12" fill="#1e3a8a" fill-opacity="0.45" stroke="#38bdf8" stroke-opacity="0.5" />
+    <text x="18" y="26" class="sans" font-size="13" font-weight="600" fill="#e0f2fe">👤 Analyst: "What should I triage first, and which modules are missing keys right now?"</text>
+  </g>
+
+  <!-- Assistant Answer Card -->
+  <g transform="translate(24, 172)">
+    <rect x="0" y="0" width="1152" height="154" rx="14" fill="#091022" stroke="#6366f1" stroke-opacity="0.5" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.35;0.85;0.35" dur="3.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="20" y="28" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">🤖 Copilot Assessment (from live PostgreSQL snapshot &amp; diagnostics):</text>
+    <text x="20" y="52" class="sans" font-size="12.5" fill="#cbd5e1">• <tspan fill="#fda4af" font-weight="700">Priority 1 (CRITICAL 94/100):</tspan> Triage <tspan class="mono" fill="#e2e8f0">paypa1-login.top</tspan> — homoglyph + deceptive <tspan class="mono">-login</tspan> affix in Rulebook v2 queue.</text>
+    <text x="20" y="74" class="sans" font-size="12.5" fill="#cbd5e1">• <tspan fill="#fcd34d" font-weight="700">Priority 2 (HIGH 88/100):</tspan> Review rogue Android package <tspan class="mono" fill="#e2e8f0">com.paypa1.wallet</tspan> (96% 8×8 perceptual logo clone, publisher mismatch).</text>
+    <text x="20" y="96" class="sans" font-size="12.5" fill="#cbd5e1">• <tspan fill="#6ee7b7" font-weight="700">Zero False Alarms:</tspan> Verified official domain <tspan class="mono" fill="#a7f3d0">paypal.com</tspan> was automatically excluded at score 0 (CLOSED).</text>
+    <text x="20" y="116" class="mono" font-size="11" fill="#94a3b8">Diagnostics note: URLhaus &amp; Safe Browsing have no API keys set — reported as not_configured, never treated as clean.</text>
+
+    <!-- Clickable-style Action Chips -->
+    <rect x="20" y="124" width="176" height="22" rx="6" fill="#1e1b4b" stroke="#6366f1" />
+    <text x="108" y="139" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#c7d2fe">→ Triage Detections</text>
+
+    <rect x="206" y="124" width="184" height="22" rx="6" fill="#0c243d" stroke="#38bdf8" />
+    <text x="298" y="139" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7dd3fc">→ Open External Watch</text>
+
+    <rect x="400" y="124" width="206" height="22" rx="6" fill="#052e22" stroke="#10b981" />
+    <text x="503" y="139" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#6ee7b7">→ Draft Takedown Report</text>
+  </g>
+</svg>
